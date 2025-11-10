@@ -1,0 +1,56 @@
+/* Write your CSS here */
+.con {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.con1 {
+  border: 0;
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+
+.head {
+  color: #0b69ff;
+  font-size: 28px;
+  text-align: center;
+  font-family: 'Roboto';
+}
+
+.para {
+  color: #333333;
+  font-size: 22px;
+  font-family: 'Roboto';
+  text-align: center;
+}
+
+.but {
+  cursor: pointer;
+  outline: none;
+  border: 0;
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-size: 17px;
+  font-family: 'Roboto';
+  border-radius: 5px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.para1 {
+  color: #0b69ff;
+  font-size: 28px;
+  font-weight: 600;
+}
